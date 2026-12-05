@@ -1,13 +1,13 @@
 ---
 date: 2027-02-14
-title: China Trip Part XX Valentine's altitude and a trash day
+title: China Trip Part 6, Valentine's altitude and a trash day
 layout: post
 tags:
 - Recycling
 - China
 category: China2025
 ---
-We had a little hike to the top of a mountain, the highest point in the province. Between the heat and humidity it was tough to keep a slow enough pace to not overheat.
+We had a little hike to the top of a mountain, the highest point in the province. Between the heat and humidity it was tough to keep a slow enough pace to not overheat. The tour guide asked K if her grandpa would be ok since he's so old, only to find out we're the same age! Grey hair is uncommon enough among Chinese to have been a casual mistake.
 
 
 - Altitude markings ![][2]

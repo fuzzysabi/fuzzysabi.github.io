@@ -1,7 +1,7 @@
 ---
 layout: post
 date: '2026-12-07'
-title: 'China Trip 2025, Part 5, Chili greenhouse and another ancient village'
+title: 'China Trip 2025 Part 5, Chili greenhouse and another ancient village'
 tags:
   - China
   - Hunan

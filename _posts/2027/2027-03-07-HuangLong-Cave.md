@@ -1,5 +1,6 @@
 ---
-title: Huanglong Cave
+date: 2027-03-07
+title: "China Trip 2025 Part 7, Huanglong Cave"
 layout: post
 tags:
 - Cave
@@ -9,18 +10,19 @@ category: China2025
 Huanglong cave houses one of the tallest spire stalagmites at nearly 20m tall
 
 
-![][1]
-![][2]
-![][3]
-![][4]
-![][5]
-![][6]
-![][7]
-![][8]
-![][9]
-![][10]
-![][11]
-![][13]
+- ![Projected movies on the rocks][1]
+- ![][2]
+- ![][3]
+- ![][4]
+- ![][5]
+- ![][6]
+- ![][7]
+- ![][8]
+- ![][9]
+- ![][10]
+- ![][11]
+- ![][13]
+{: .gallery}
 
 [1]: /pictures/Hunan/HuangLongCave/PXL_20250610_072531438.webp
 [2]: /pictures/Hunan/HuangLongCave/PXL_20250610_070947719.webp
